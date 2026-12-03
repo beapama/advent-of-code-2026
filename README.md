@@ -1,1 +1,27 @@
-# advent-of-code-2026
+# Advent of Code 2026
+
+My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in Python and solved without AI assistance.
+
+## Solutions
+
+| Day | Puzzle | Main idea | Notes |
+|----:|--------|-----------|-------|
+<!-- Add one row per day, e.g.:
+| [01](solutions/day01.py) | Puzzle name | Two-pointer scan | Part 2 needed a set instead of a list |
+-->
+
+## Running
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env          # then paste your AoC session cookie
+
+python aoc.py new 1           # create the solution and test files for a day
+python aoc.py fetch 1         # download your puzzle input
+python aoc.py run 1           # run both parts and show timings
+pytest                        # check solutions against the puzzle examples
+```
+
+Each solution exposes `parse`, `part1` and `part2`, so every day can be run and tested the same way.
+
+Puzzle inputs and puzzle text are not included, [as requested by the Advent of Code creator](https://adventofcode.com/2026/about). To run a solution, download your own input with `python aoc.py fetch <day>`.
