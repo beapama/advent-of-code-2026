@@ -6,7 +6,8 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 | Day | Puzzle | Main idea | Notes |
 |----:|--------|-----------|-------|
-| [01](solutions/day01.py) | Dusty Shed | Count IDs in a dict, sort by frequency | Part 2 takes the least common IDs instead of the most common. Solved with AI assistance |
+| [01](solutions/day01.py) | Dusty Shed | Count IDs in a dict, sort by frequency | Part 2 takes the least common IDs instead of the most common.|
+| [02](solutions/day02.py) | Fulminating Farmland | Modular arithmetic on a 6-color cycle | Part 2 is greedy: always pick the remaining color that moves the farthest. |
 <!-- Add one row per day, e.g.:
 | [01](solutions/day01.py) | Puzzle name | Two-pointer scan | Part 2 needed a set instead of a list |
 -->
