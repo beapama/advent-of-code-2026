@@ -25,7 +25,11 @@ def part1(grid):
                 continue
 
             for d in range(1, min(h - line, w - col)):
-                if grid[line + d][col + d] == "#" and grid[line + d][col] == "#" and grid[line][col + d] == "#":
+                if (
+                    grid[line + d][col + d] == "#"
+                    and grid[line + d][col] == "#"
+                    and grid[line][col + d] == "#"
+                ):
                     total += 1
 
     return total

@@ -10,11 +10,12 @@ with the largest distance (6 down to 1).
 
 from collections import Counter
 
-
 CORES = "roygbv"
+
 
 def parse(text: str):
     return text.strip()
+
 
 def part1(program):
     position = 0
@@ -39,7 +40,7 @@ def part2(program):
     total = 0
 
     for _ in range(len(program)):
-        
+
         for distance in range(len(CORES), 0, -1):
             color = CORES[(position + distance) % len(CORES)]
 

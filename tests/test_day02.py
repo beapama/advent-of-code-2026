@@ -20,21 +20,27 @@ def test_part2_example():
     assert day.part2(day.parse(EXAMPLE)) == PART2_EXAMPLE
 
 
-@pytest.mark.parametrize("program, expected", [
-    ("obbvb", 16),
-    ("roygbv", 11),
-    ("vbgyor", 30),
-    ("vvvvvv", 35),
-])
+@pytest.mark.parametrize(
+    "program, expected",
+    [
+        ("obbvb", 16),
+        ("roygbv", 11),
+        ("vbgyor", 30),
+        ("vvvvvv", 35),
+    ],
+)
 def test_part1_other_examples(program, expected):
     assert day.part1(day.parse(program)) == expected
 
 
-@pytest.mark.parametrize("program, expected", [
-    ("rybryb", 32),
-    ("vrvbvg", 33),
-    ("groovyyoyo", 55),
-    ("roygbvroygbvroygbv", 103),
-])
+@pytest.mark.parametrize(
+    "program, expected",
+    [
+        ("rybryb", 32),
+        ("vrvbvg", 33),
+        ("groovyyoyo", 55),
+        ("roygbvroygbvroygbv", 103),
+    ],
+)
 def test_part2_examples(program, expected):
     assert day.part2(day.parse(program)) == expected

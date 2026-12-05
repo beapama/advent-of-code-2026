@@ -42,7 +42,7 @@ def part2(data) -> int:
     raise NotImplementedError
 '''
 
-TEST_TEMPLATE = '''import pytest
+TEST_TEMPLATE = """import pytest
 
 from aoc import read_input
 from solutions import day{day:02d} as day
@@ -62,7 +62,7 @@ def test_part1_example():
 @pytest.mark.skipif(EXAMPLE is None or PART2_EXAMPLE is None, reason="example not set")
 def test_part2_example():
     assert day.part2(day.parse(EXAMPLE)) == PART2_EXAMPLE
-'''
+"""
 
 
 def input_path(day: int, example: bool = False) -> Path:
@@ -91,7 +91,9 @@ def cmd_new(day: int) -> None:
 def cmd_run(day: int) -> None:
     text = read_input(day)
     if text is None:
-        sys.exit(f"No input for day {day}. Paste it into {input_path(day).relative_to(ROOT)}")
+        sys.exit(
+            f"No input for day {day}. Paste it into {input_path(day).relative_to(ROOT)}"
+        )
     module = importlib.import_module(f"solutions.day{day:02d}")
     for name in ("part1", "part2"):
         start = time.perf_counter()
@@ -105,7 +107,9 @@ def cmd_run(day: int) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     parser.add_argument("command", choices=["new", "run"])
     parser.add_argument("day", type=int)
     args = parser.parse_args()
